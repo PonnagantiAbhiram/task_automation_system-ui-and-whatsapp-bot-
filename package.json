@@ -1,0 +1,19 @@
+{
+  "name": "task-automation-system",
+  "version": "1.0.0",
+  "description": "Task automation system with WhatsApp bot and React frontend",
+  "main": "bot/index.js",
+  "scripts": {
+    "start": "node bot/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
